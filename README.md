@@ -408,17 +408,6 @@ assert wrap_type(Animal[int]) not in tree
 
 Not supported yet: tuple variadics (`tuple[int, ...]` is not matched against `tuple[int, int]`), structural matching of `Protocol`s, `TypeVar` bounds and variance, `NewType`, `Self`, and `functools.partial` or callable objects in `wrap_func`.
 
-### Errors
-
-All errors derive from `peritype.errors.PeritypeError`.
-
-| Error                             | Raised when                                               |
-| --------------------------------- | --------------------------------------------------------- |
-| `UnresolvedTypeVarError`          | A `TypeVar` has no value in the current context           |
-| `UnresolvedForwardRefError`       | A string annotation cannot be resolved                    |
-| `IncompatibleTypesError`          | `specialize_with` is given a wrap of an unrelated family  |
-| `UnresolvedFunctionTypeVarsError` | `specialize_from_return` cannot infer every type variable |
-
 ## License
 
 Peritype is released under the MIT license, see [LICENSE.txt](LICENSE.txt).
